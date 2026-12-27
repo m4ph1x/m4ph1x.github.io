@@ -20,7 +20,7 @@ jobs:
       - name: Build Astro
         uses: withastro/action@v3
         with:
-          node-version: 22.13.0
+          node-version: 22.23.4
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
